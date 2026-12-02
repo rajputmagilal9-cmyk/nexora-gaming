@@ -1,0 +1,61 @@
+name: nexora_gaming
+description: "NEXORA GAMING — a premium futuristic esports companion app. Tournaments, community, AI creator studio, thumbnail maker and daily challenges."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase stack (configured via flutterfire CLI — see FIREBASE_SETUP.md)
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.4
+
+  # State management
+  provider: ^6.1.2
+
+  # UI / animation / icons
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  google_nav_bar: ^5.0.6
+  font_awesome_flutter: ^10.7.0
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+
+  # Media & files
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  path_provider: ^2.1.4
+  gal: ^2.3.0
+  share_plus: ^10.0.2
+
+  # Utilities
+  shared_preferences: ^2.3.2
+  intl: ^0.19.0
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/templates/
+
+  # NOTE: Display fonts (Orbitron / Rajdhani) are loaded at runtime via the
+  # `google_fonts` package. See README.md → "Fonts" for how to bundle them
+  # locally for fully offline builds.
